@@ -18,7 +18,7 @@ import "./App.css";
 
 // ⚠️ REPLACE WITH YOUR REAL, REACHABLE EMAIL BEFORE DEPLOYING
 const YOUR_NAME = "Bipin Koirala";
-const YOUR_EMAIL = "your-email@example.com";
+const YOUR_EMAIL = "bipinkoirala2061@gmail.com";
 
 function App() {
   const [principal, setPrincipal] = useState<number>(1000000);
