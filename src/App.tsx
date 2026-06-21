@@ -16,7 +16,6 @@ import {
 } from "./emiCalculations";
 import "./App.css";
 
-// ⚠️ REPLACE WITH YOUR REAL, REACHABLE EMAIL BEFORE DEPLOYING
 const YOUR_NAME = "Bipin Koirala";
 const YOUR_EMAIL = "bipinkoirala2061@gmail.com";
 
@@ -272,7 +271,6 @@ function App() {
             </ResponsiveContainer>
           </div>
 
-          {/* Payoff timeline — signature element */}
           <div className="timeline-block">
             <p className="timeline-label">Payoff timeline</p>
             <div className="timeline-bar-wrap">
